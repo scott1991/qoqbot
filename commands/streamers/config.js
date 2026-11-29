@@ -341,5 +341,12 @@ module.exports = [
     aliases: ['!捏摸人數', '!捏寶人數', '!默默大帝人數', '!默娘人數'],
     youtubeChannelId: 'UCFiIsVOC1p_gfTYDYXXfl4g',
     twitchUsername: 'nemesisxdfp'
+  },
+  {
+    displayName: '宓Iseri',
+    command: '!宓人數',
+    aliases: ['!小宓人數', '!宓宓人數', '!宓Iseri人數', '!iseri人數', '!iseri_aetris人數', '!宓いせり人數', '!いせり人數'],
+    youtubeChannelId: null,
+    twitchUsername: 'iseri_aetris'
   }
 ];
